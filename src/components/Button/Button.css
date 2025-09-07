@@ -1,0 +1,21 @@
+.custom-button {
+  border: 1px solid #2563eb; /* medium blue border */
+  border-radius: 15px;
+  min-width: 250px;
+  background-color: #3b82f6; /* softer blue */
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0.75rem 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.custom-button:hover {
+  background-color: #60a5fa; /* lighter blue on hover */
+  transform: translateY(-2px);
+}
+
+.custom-button:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
+}
